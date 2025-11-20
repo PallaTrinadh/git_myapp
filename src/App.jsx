@@ -12,7 +12,7 @@ export default function App() {
   return (
     <BrowserRouter>
       <Navbar />
-      <div style={{ padding: "20px" }}>
+      <div style={{ padding: "30px" }}>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/products" element={<Products />} />
